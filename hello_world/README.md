@@ -1,1 +1,1 @@
-C - Hello, World
+Hello World project in C
